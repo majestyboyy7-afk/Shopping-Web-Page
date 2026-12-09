@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles.css">
+  <title>Frontend Mentor | Product list with cart</title>
+</head>
+<body>
+  <main class="shop-layout">
+    <section class="catalog" aria-labelledby="catalog-title">
+      <h1 id="catalog-title">Desserts</h1>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <aside class="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Your Cart (<span id="cart-count">0</span>)</h2>
+      <div id="cart-content"></div>
+    </aside>
+  </main>
+
+  <dialog class="confirmation-modal" id="confirmation-modal">
+    <div class="confirmation-card">
+      <img class="confirmation-icon" src="./assets/images/icon-order-confirmed.svg" alt="">
+      <h2>Order Confirmed</h2>
+      <p>We hope you enjoy your food!</p>
+      <div class="confirmation-items" id="confirmation-items"></div>
+      <button class="primary-button" id="new-order-button" type="button">Start New Order</button>
+    </div>
+  </dialog>
+
+  <script src="./script.js"></script>
+</body>
+</html>
